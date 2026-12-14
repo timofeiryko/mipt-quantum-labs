@@ -1,0 +1,4 @@
+transition,n_upper,lambda_H_nm,lambda_D_nm,delta_lambda_nm,R_H_m_inv,R_D_m_inv,Mp_to_me_ratio
+alpha,3,656.28,656.1,-0.178,10970700.0,10973700.0,1836.1
+beta,4,486.13,486.0,-0.132,10970700.0,10973700.0,1836.1
+gamma,5,434.05,433.93,-0.118,10970700.0,10973700.0,1836.1

@@ -1,0 +1,4 @@
+state_code,transition_description,drum_theta,lambda_exp_nm,photon_energy_eV,wavenumber_cm_inv,notes
+nu_1_0,v''=1 -> v'=0,2344,615.0,2.016,16260,"Начало полосы поглощения с v""=1"
+nu_1_5,v''=1 -> v'=5,2242,594.0,2.087,16835,"Пятый колебательный кант с v""=1"
+nu_gr,граница схождения,1850,522.0,2.375,19157,Диссоциационный континуум B 3Pi0u+
