@@ -6,8 +6,8 @@
 
 ## Подготовка к сдаче
 
-- **Интерактивный гайд и блоки «В конспект»:** [tryko.site/flashcards/quantum/](https://tryko.site/flashcards/quantum/)
-- **Ключевые флешкарточки (45 карточек):** [tryko.site/flashcards/quantum/cards.html](https://tryko.site/flashcards/quantum/cards.html)
+- **Интерактивный гайд (с нуля + «В конспект»):** [tryko.site/flashcards/quantum/](https://tryko.site/flashcards/quantum/)
+- **Ключевые флешкарточки (52 карточки):** [tryko.site/flashcards/quantum/cards.html](https://tryko.site/flashcards/quantum/cards.html)
 
 ## Лабораторные работы
 
